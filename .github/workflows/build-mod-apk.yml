@@ -96,4 +96,5 @@ jobs:
             - **Interactive Bongo Cat Overlay**: taps on every touch & key press, draggable, tap counter, settings in **Settings → Appearance → Bongo Cat**.
             - **Wallpaper Color Sync**: extracts vibrant accent color from your chosen wallpaper and harmonizes Material You / Monet UI colors automatically + crystal-clear wallpaper toggle in **Settings → Appearance → Chat Wallpaper**.
             - **Web Dev Toolkit** (in integrated Browser menu): Responsive Viewport Switcher (Auto / Mobile 375 / Tablet 768 / Desktop 1280), CSS Layout Debug Overlay (element outlines + live W×H HUD + overflow warning), and 1-tap Hard Reload & Clear Cache.
+            - **In-App Icon & Name Switcher** (**Settings → Appearance → App Icon & Name**): switch launcher icon & name between presets (AntiGem Mod, Bongo IDE, Cyber Code, Studio) or pin a custom Home Screen icon with any image from your gallery and any custom name.
           files: output/AntiGem-Mod-*.apk

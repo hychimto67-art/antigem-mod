@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Warm pastel background -->
+    <path
+        android:fillColor="#1E1B2E"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Subtle glow circle -->
+    <path
+        android:fillColor="#2E2646"
+        android:pathData="M54,54m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0" />
+    <!-- Cat head and ears -->
+    <path
+        android:fillColor="#FFFCFA"
+        android:strokeColor="#23232A"
+        android:strokeWidth="2.5"
+        android:pathData="M24,74 C24,52 29,40 34,36 L36,22 L46,32 Q54,29 62,32 L72,22 L74,36 C79,40 84,52 84,74 Z" />
+    <!-- Inner ears -->
+    <path
+        android:fillColor="#FFB8C8"
+        android:pathData="M37,27 L36,35 L43,34 Z" />
+    <path
+        android:fillColor="#FFB8C8"
+        android:pathData="M71,27 L72,35 L65,34 Z" />
+    <!-- Cheeks -->
+    <path
+        android:fillColor="#FF9EB5"
+        android:fillAlpha="0.65"
+        android:pathData="M34,54m-4.5,0a4.5,3 0,1 1,9 0a4.5,3 0,1 1,-9 0" />
+    <path
+        android:fillColor="#FF9EB5"
+        android:fillAlpha="0.65"
+        android:pathData="M74,54m-4.5,0a4.5,3 0,1 1,9 0a4.5,3 0,1 1,-9 0" />
+    <!-- Eyes -->
+    <path
+        android:fillColor="#23232A"
+        android:pathData="M43,49m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0" />
+    <path
+        android:fillColor="#23232A"
+        android:pathData="M65,49m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0" />
+    <!-- Mouth :3 -->
+    <path
+        android:strokeColor="#23232A"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M49,55 Q51.5,59 54,55.5 Q56.5,59 59,55" />
+    <!-- Desk -->
+    <path
+        android:fillColor="#A78BFA"
+        android:strokeColor="#23232A"
+        android:strokeWidth="2.5"
+        android:pathData="M16,69 L92,69 Q95,69 95,72 L95,84 Q95,87 92,87 L16,87 Q13,87 13,84 L13,72 Q13,69 16,69 Z" />
+    <!-- Left raised paw -->
+    <path
+        android:fillColor="#FFFCFA"
+        android:strokeColor="#23232A"
+        android:strokeWidth="2.5"
+        android:pathData="M21,62 C18,54 25,49 30,54 C33,57 32,64 27,66 C23,67 22,65 21,62 Z" />
+    <!-- Right slapped paw on desk -->
+    <path
+        android:fillColor="#FFFCFA"
+        android:strokeColor="#23232A"
+        android:strokeWidth="2.5"
+        android:pathData="M66,72 C66,68 78,68 78,72 C78,77 66,77 66,72 Z" />
+</vector>

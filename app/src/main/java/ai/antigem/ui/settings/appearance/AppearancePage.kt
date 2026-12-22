@@ -10,6 +10,7 @@ import androidx.compose.runtime.*
 internal fun AppearancePage(open: (SettingsSection) -> Unit) {
     val (blue, green, amber, orange, violet) = homeAccents()
     var showBongoCat by remember { mutableStateOf(false) }
+    var showAppIconName by remember { mutableStateOf(false) }
     with(SettingsHomeIcons) {
         SettingsRowList(listOf(
             listOf(
@@ -21,12 +22,16 @@ internal fun AppearancePage(open: (SettingsSection) -> Unit) {
             ),
             listOf(
                 SettingsRowItem(Paw, amber, PETS.title) { open(PETS) },
-                SettingsRowItem(Paw, orange, "Bongo Cat") { showBongoCat = true }
+                SettingsRowItem(Paw, orange, "Bongo Cat") { showBongoCat = true },
+                SettingsRowItem(Theme, violet, "App Icon & Name") { showAppIconName = true }
             )
         ))
     }
     if (showBongoCat) {
         ai.antigem.ui.components.BongoCatSettingsDialog(onDismiss = { showBongoCat = false })
+    }
+    if (showAppIconName) {
+        ai.antigem.ui.components.AppIconNameDialog(onDismiss = { showAppIconName = false })
     }
 }
 
