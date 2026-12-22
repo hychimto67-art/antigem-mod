@@ -47,6 +47,9 @@ jobs:
           echo "version_name=$VERSION_NAME" >> "$GITHUB_OUTPUT"
           echo "tag=v${VERSION_NAME}-mod-${GITHUB_RUN_NUMBER}" >> "$GITHUB_OUTPUT"
 
+      - name: Pin netcap release hashes
+        run: bash scripts/netcap_release/netcap_release.sh pin
+
       - name: Prepare Release Keystore
         env:
           RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
