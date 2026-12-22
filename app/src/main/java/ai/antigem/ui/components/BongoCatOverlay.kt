@@ -99,17 +99,17 @@ object BongoCatState {
         sp?.edit()?.putLong(KEY_TAPS, tapCount)?.apply()
     }
 
-    fun setEnabled(value: Boolean) {
+    fun updateEnabled(value: Boolean) {
         enabled = value
         sp?.edit()?.putBoolean(KEY_ENABLED, value)?.apply()
     }
 
-    fun setShowCounter(value: Boolean) {
+    fun updateShowCounter(value: Boolean) {
         showCounter = value
         sp?.edit()?.putBoolean(KEY_COUNTER, value)?.apply()
     }
 
-    fun setSizeScale(value: Float) {
+    fun updateSizeScale(value: Float) {
         val clamped = value.coerceIn(0.6f, 1.6f)
         sizeScale = clamped
         sp?.edit()?.putFloat(KEY_SCALE, clamped)?.apply()
@@ -470,7 +470,7 @@ fun BongoCatSettingsDialog(onDismiss: () -> Unit) {
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text("Show Bongo Cat", style = MaterialTheme.typography.bodyMedium)
-                    Switch(checked = BongoCatState.enabled, onCheckedChange = BongoCatState::setEnabled)
+                    Switch(checked = BongoCatState.enabled, onCheckedChange = BongoCatState::updateEnabled)
                 }
 
                 Row(
@@ -481,7 +481,7 @@ fun BongoCatSettingsDialog(onDismiss: () -> Unit) {
                     Text("Show tap counter", style = MaterialTheme.typography.bodyMedium)
                     Switch(
                         checked = BongoCatState.showCounter,
-                        onCheckedChange = BongoCatState::setShowCounter,
+                        onCheckedChange = BongoCatState::updateShowCounter,
                         enabled = BongoCatState.enabled
                     )
                 }
@@ -494,7 +494,7 @@ fun BongoCatSettingsDialog(onDismiss: () -> Unit) {
                     )
                     Slider(
                         value = BongoCatState.sizeScale,
-                        onValueChange = BongoCatState::setSizeScale,
+                        onValueChange = BongoCatState::updateSizeScale,
                         valueRange = 0.6f..1.6f,
                         enabled = BongoCatState.enabled
                     )
